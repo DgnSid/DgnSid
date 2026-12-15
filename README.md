@@ -2,7 +2,7 @@
 
 Full stack developer based in Cotonou, Benin (UTC+1). I build web apps and APIs with **TypeScript, React and Node.js**, and I put **LLMs** to work in real products. My background in electronic engineering means I'm just as comfortable writing firmware and wiring sensor data into a dashboard.
 
-- Co-founder of **EBIDDER**, a GovTech startup building AI tools for public procurement (LLM document extraction, evaluation harness)
+- AI Dev at **EBIDDER**, a GovTech startup building AI tools for public procurement (LLM document extraction, evaluation harness)
 - Built the backend of **SERO**, a telemedicine platform (teleconsultation, WebRTC calls, QR-verified prescriptions)
 - Organizing team member of the **TechNova Challenge**, a national student innovation competition
 
